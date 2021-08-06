@@ -18,3 +18,12 @@ Japanese version = https://github.com/andanteyk/ElectronicObserver
 
 ## Why are there so many files in the English version?
 It's a technical limitation, we're working on fixing this. 
+
+# UI (File > Settings > UI)
+
+The English version has a dark theme. You will need to restart for the theme to apply.
+
+![](https://cdn.discordapp.com/attachments/873257507794079764/873257519856898108/unknown.png)![](https://cdn.discordapp.com/attachments/873257507794079764/873257874124587008/unknown.png)
+
+You can also switch the language if you don't like the default setting. The default language depends on your system language. If your system language is Japanese, the default language will also be Japanese, otherwise it will be English. Changing the language also requires a restart.
+![](https://cdn.discordapp.com/attachments/873257507794079764/873258709302775899/unknown.png)![](https://cdn.discordapp.com/attachments/873257507794079764/873258520110309447/unknown.png)
