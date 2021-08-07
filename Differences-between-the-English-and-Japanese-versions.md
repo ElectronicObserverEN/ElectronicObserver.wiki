@@ -27,3 +27,13 @@ The English version has a dark theme. You will need to restart for the theme to 
 
 You can also switch the language if you don't like the default setting. The default language depends on your system language. If your system language is Japanese, the default language will also be Japanese, otherwise it will be English. Changing the language also requires a restart.
 ![](https://cdn.discordapp.com/attachments/873257507794079764/873258709302775899/unknown.png)![](https://cdn.discordapp.com/attachments/873257507794079764/873258520110309447/unknown.png)
+
+# Cache Folder
+
+In the English version, the cache folder is saved in local app data: ``C:\Users\<user>\AppData\Local\ElectronicObserver``. You can write ``%LocalAppData%\ElectronicObserver`` in Windows explorer to get to it. The cache folder is named "CEF".
+
+# Auto update
+
+When a new version is released, the updater will automatically get started and download the latest version.
+
+![](https://cdn.discordapp.com/attachments/873257507794079764/873372028189687808/unknown.png)![](https://cdn.discordapp.com/attachments/873257507794079764/873372951544750090/unknown.png)
