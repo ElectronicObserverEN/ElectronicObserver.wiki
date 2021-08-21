@@ -11,7 +11,7 @@ English version = https://github.com/gre4bee/ElectronicObserver
 Japanese version = https://github.com/andanteyk/ElectronicObserver
 
 # How to switch from the Japanese version to the English version?
-1. Download the latest version from the [release page](https://github.com/gre4bee/ElectronicObserver/releases)
+1. Download the latest version from the [release page](https://github.com/gre4bee/ElectronicObserver/releases) (look for a link that says ElectronicObserver<version>EN.zip, version is usually a 3 or 4 digit number)
 2. Extract the contents of the zip file
 3. Copy the "Record" and "Settings" folders from the Japanese version into the English version
 4. Start "ElectronicObserver.exe"
