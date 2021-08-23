@@ -10,6 +10,8 @@ English version = https://github.com/gre4bee/ElectronicObserver
 
 Japanese version = https://github.com/andanteyk/ElectronicObserver
 
+There are 2 ways to download EO (七四式), manual (explained here) and [automated](https://github.com/gre4bee/ElectronicObserver/wiki/First-time-use).
+
 # How to switch from the Japanese version to the English version?
 1. Download the latest version from the [release page](https://github.com/gre4bee/ElectronicObserver/releases) (look for a link that says ElectronicObserver< version >EN.zip, version is usually a 3 or 4 digit number)
 2. Extract the contents of the zip file
