@@ -1,3 +1,5 @@
+Note: this is still a work in progress, more tasks and conditions will be added as needed, visual design still needs some work too, suggestions are welcome
+
 # Introduction
 Quest tracker manager allows you to create custom trackers for quests. A tracker consists of tasks[1] and conditions[2]. Tasks are things getting an S rank on a certain boss node or finishing an expedition. Conditions are checks for your fleet composition, for example, having a certain number of destroyers in your fleet.
 
