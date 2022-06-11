@@ -2,6 +2,10 @@
 
 While the feature is called auto reload, all it does is open a dialog to ask you if you want to reload, which you have to manually confirm. This is to avoid any risks of being confused with forbidden automatic game operation tools.
 
+Example with the rules created at the end of this page (only allowed to sortie to 1-2):
+
+![](https://github.com/ElectronicObserverEN/Wiki/blob/main/Tools/AutoReload/AutoReloadExample.png)
+
 # Overview
 
 You can create a new auto reload rule by selecting a map from the dropdown menu (1) and click the add button (2).
