@@ -16,7 +16,7 @@
 
 Here is an example of an image that can be imported by the fleet image generator. Copy this image to your clipboard and press the load button.
 
-![](https://cdn.discordapp.com/attachments/618459224925667340/1011526629438275604/Example.png)
+https://cdn.discordapp.com/attachments/618459224925667340/1011526629438275604/Example.png
 
 # Air base import
 
