@@ -12,7 +12,7 @@
 4. Image type
 5. Visible fleets
 6. Air base import
-7. Settings
+7. Configuration
 
 # Air base import
 
