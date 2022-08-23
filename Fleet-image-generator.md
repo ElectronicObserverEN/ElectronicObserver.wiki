@@ -15,6 +15,7 @@
 7. Configuration
 
 Here is an example of an image that can be imported by the fleet image generator. Copy this image to your clipboard and press the load button.
+
 Note: it looks like copying the image in Firefox doesn't work, it works normally in Edge though.
 
 ![](https://github.com/ElectronicObserverEN/Wiki/blob/main/Tools/FleetImageGenerator/Example.png)
