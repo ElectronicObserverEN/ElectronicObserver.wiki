@@ -42,13 +42,13 @@ Equipment upgrade planner calculate remaining upgrades cost for your plans.
 
 Total cost is displayed on the right.
 
-For each plan, cost calculation requires some informations : 
+For each plan, cost calculation requires some information : 
    - From which level will you start using the upgrade slider ? (7~ means you will use slider starting from the 7 to 8 upgrade)
    - Which helper will you use for the upgrade
 
       - Helper will be used to display the equipment you will get after conversion (if you're planning to convert it)
 
-      - Some upgrades has different cost depending on helper 
+      - Some upgrades have different cost depending on helper 
 
 ![CostDisplay](https://raw.githubusercontent.com/ElectronicObserverEN/Wiki/main/Tools/EquipmentUpgradePlanner/CostDisplay.png)
 
