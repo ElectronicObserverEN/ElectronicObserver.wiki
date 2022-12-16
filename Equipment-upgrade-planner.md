@@ -62,13 +62,13 @@ For each helper "group" you can see :
 
 You can also enable a "compact mode" for the display of helpers.
 
-When this mode is enabled, the days will still be colored depending on the previous rules.
+When this mode is enabled, the days will still be colored according to the rules above.
 But the helpers will only be displayed when you hover a day.
 
 ![HelpersCompact](https://raw.githubusercontent.com/ElectronicObserverEN/Wiki/main/Tools/EquipmentUpgradePlanner/HelpersCompact.png)
 
 You can filter plans depending on the upgrade days :
    - "All" means all plans will be displayed
-   - "Today" means only today's plans will be displayed
+   - "Today" means only plans of equipments that can be upgraded today will be displayed
 
 ![DaysFilters](https://raw.githubusercontent.com/ElectronicObserverEN/Wiki/main/Tools/EquipmentUpgradePlanner/DaysFilters.png)
