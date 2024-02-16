@@ -1,5 +1,7 @@
 Welcome to the ElectronicObserver wiki!
 
+### Usage guides
+
 - [Differences between the English and Japanese versions](https://github.com/ElectronicObserverEN/ElectronicObserver/wiki/Differences-between-the-English-and-Japanese-versions)
 
 - [First time use](https://github.com/ElectronicObserverEN/ElectronicObserver/wiki/First-time-use)
@@ -13,3 +15,7 @@ Welcome to the ElectronicObserver wiki!
 - [Fleet image generator](https://github.com/ElectronicObserverEN/ElectronicObserver/wiki/Fleet-image-generator)
 
 - [Quest tracker manager](https://github.com/ElectronicObserverEN/ElectronicObserver/wiki/Quest-tracker-manager)
+
+### Development
+
+- [Browser debugging](https://github.com/ElectronicObserverEN/ElectronicObserver/wiki/Browser-debugging)
