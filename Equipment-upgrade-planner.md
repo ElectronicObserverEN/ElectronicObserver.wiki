@@ -3,6 +3,10 @@ Equipment upgrade plans allows you to list the equipments you want to upgrade in
 This feature comes with a window to manage the plans and a view you can add to your layout.
 
 # How to use
+
+![image](https://github.com/ElectronicObserverEN/ElectronicObserver/assets/40002167/ff64b3a6-4997-40e8-ab7f-f21d874c0a90)
+
+
 2 ways to add plans : 
 1. Create plan from an equipment in your arsenal
 
