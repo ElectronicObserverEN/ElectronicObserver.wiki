@@ -16,6 +16,12 @@ Welcome to the ElectronicObserver wiki!
 
 - [Quest tracker manager](https://github.com/ElectronicObserverEN/ElectronicObserver/wiki/Quest-tracker-manager)
 
+### Data submission
+
+- [PoiDB](https://github.com/ElectronicObserverEN/ElectronicObserver/wiki/PoiDB)
+
+- [Bonodere](https://github.com/ElectronicObserverEN/ElectronicObserver/wiki/Bonodere)
+
 ### Development
 
 - [Browser debugging](https://github.com/ElectronicObserverEN/ElectronicObserver/wiki/Browser-debugging)
